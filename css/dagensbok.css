@@ -1,0 +1,92 @@
+body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #a54b4b;
+        }
+
+        .book {
+            height: 100vh;
+            display: flex;
+        }
+
+        .page {
+            width: calc(100% - 90px);
+            background-color: #fffdf8;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .diary {
+            width: 70%;
+            height: 85%;
+            display: flex;
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .date {
+            padding: 15px;
+        }
+
+        .date input {
+            font-size: 20px;
+            border: none;
+            background: transparent;
+        }
+
+        .moods {
+            padding: 20px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .moods button {
+            font-size: 35px;
+            border: none;
+            background: transparent;
+            cursor: pointer;
+        }
+
+        .moods button.selected {
+            background-color: #f2dada;
+        }
+
+        .section {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .section a {
+            font-size: 30px;
+            color: #333;
+            text-decoration: none;
+        }
+
+        .section a:hover {
+            text-decoration: underline;
+        }
+
+        .back {
+            padding: 15px;
+            color: #a54b4b;
+            text-decoration: none;
+        }
+
+        .back:hover {
+            text-decoration: underline;
+        }
+
+        .pages {
+            width: 90px;
+            background: repeating-linear-gradient(
+                to right,
+                white 0px,
+                white 21px,
+                #ccc 22px,
+                white 24px
+            );
+            border-right: 12px solid #a54b4b;
+        }
