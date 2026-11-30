@@ -4,22 +4,30 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Settings</title>
-        <link rel="stylesheet" href="css/style.css">
-        <script src="front-hand.JS"></script>
+        <link rel="stylesheet" href="css/settings.css">
     </head>
     <body class="setting">
-        <div>
-            <h2>My Profile</h2>
-            <h2>Share</h2>
-            <h2>Bacground</h2>
-            <h2>-----</h2>
-            <h2>-----</h2>
-            <h2>-----</h2>
+        <div class="book">
+            <div class="page">
+                <div class="settings">
+                    <h1>SETTINGS</h1>
+
+                    <h2>Profil</h2>
+                    <button onClick="location.href='my_profile.html'">My Profile</button>
+                    <button onClick="location.href=''">Share</button>
+
+                    <h2>Utseende</h2>
+                    <h3 for="fargeVelger">Bakgrunnsfarge:
+                        <input type="color" id="fargeVelger">
+                        <button onclick="setting()">Lagre</button>
+                    </h3x>
+                    <p><a href="menu.html">Back to menu</a></p>
+                </div>
+            </div>
+            <div class="pages"></div>
         </div>
-        <button onClick="location.href='menu.html'">menu</button>
-        <button onClick="location.href='my_profile.html'">My Profile</button>
-        <button onClick="location.href=''">Share</button>
-        <button onClick="location.href=''">Bacground</button>
-    <script src="front-hand.JS"></script>
+
+        <!-- Scriptet står nederst, så body finnes når det kjører -->
+        <script src="front-hand.JS"></script>
     </body>
 </html>

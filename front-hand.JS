@@ -1,13 +1,11 @@
-if (localStorage.getItem("tema") === "setting") {
-    document.body.classList.add("setting");
+// Kjører på hver side: bruk lagret farge
+const lagret = localStorage.getItem("bakgrunn");
+if (lagret) {
+    document.body.style.background = lagret;
 }
-
-function byttTema() {
-    document.body.classList.toggle("setting");
-
-    if (document.body.classList.contains("setting")) {
-        localStorage.setItem("tema", "setting");
-    } else {
-        localStorage.setItem("tema", "lys");
-    }
+// Kjøres når du trykker Lagre på innstillingssiden
+function setting() {
+    const farge = document.getElementById("fargeVelger").value;
+    document.body.style.background = farge;
+    localStorage.setItem("bakgrunn", farge);
 }
