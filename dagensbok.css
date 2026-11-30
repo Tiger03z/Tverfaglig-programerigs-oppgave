@@ -1,0 +1,107 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #a54b4b;
+}
+
+.book {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+}
+
+.page {
+    width: calc(100% - 90px);
+    min-height: 100vh;
+    background-color: #fffdf8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.diary {
+    width: 100%;
+    max-width: 750px;
+    height: 85vh;
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+}
+
+.date {
+    text-align: center;
+    padding: 15px;
+    border-bottom: 1px solid #dddddd;
+}
+
+.date input {
+    font-size: 20px;
+    border: none;
+    background: transparent;
+    color: #333;
+}
+
+.moods {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    border-bottom: 1px solid #dddddd;
+}
+
+.moods button {
+    font-size: 35px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+.moods button.selected {
+    background-color: #f2dada;
+    border-radius: 5px;
+}
+
+.section {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 1px solid #dddddd;
+}
+
+.section a {
+    color: #333;
+    font-size: 30px;
+    text-decoration: none;
+}
+
+.section a:hover {
+    color: #a54b4b;
+}
+
+.back {
+    text-align: center;
+    padding: 15px;
+    color: #a54b4b;
+    text-decoration: none;
+}
+
+.pages {
+    width: 90px;
+    min-height: 100vh;
+    flex-shrink: 0;
+    background: repeating-linear-gradient(
+        to right,
+        white 0px,
+        white 21px,
+        #cccccc 22px,
+        white 24px
+    );
+    border-right: 12px solid #a54b4b;
+}
