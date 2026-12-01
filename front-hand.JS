@@ -7,6 +7,12 @@ function brukFarge(farge) {
         side.style.background = farge;
     }
 
+    // Den siste boksen ytterst til høyre (kanten) skal ha samme farge som bakgrunnen.
+    // De hvite arkene inni beholder den stripete CSS-bakgrunnen.
+    const ark = document.querySelector(".pages");
+    if (ark) {
+        ark.style.borderRight = "12px solid " + farge;
+    }
 }
 
 // Kjører på hver side: bruk lagret bakgrunnsfarge
