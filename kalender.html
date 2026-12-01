@@ -1,23 +1,59 @@
+
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>My mood trackere</title>
-        <link rel="stylesheet" href="css/style.css">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calendar</title>
+    <link rel="stylesheet" href="css/kalender.css">
+
+    <style>
         
+    </style>
+</head>
 
-    </head>
-    <body class="setting">
-        <div>
-            <h1>My Moodtracker</h1>
+<body>
+    <div class="book">
+        <div class="page">
+            <div class="calendar">
+
+                <h1>CALENDAR</h1>
+
+                <div class="month">
+                    <span>❮</span>
+                    <h2>November 2026</h2>
+                    <span>❯</span>
+                </div>
+
+                <div class="days">
+                    <span>Mon</span><span>Tue</span><span>Wed</span>
+                    <span>Thu</span><span>Fri</span><span>Sat</span>
+                    <span>Sun</span>
+                </div>
+
+                <div class="dates" id="dates"></div>
+
+                <div class="links">
+                    <a href="menu.html">Back to Menu</a>
+                    <a href="dagensbok.html">Page Today</a>
+                </div>
+
+            </div>
         </div>
 
-        <div>
-            <button></button>
-        </div>
-        <button onClick="location.href='menu.html'">menu</button>
-        <button onClick="location.href='dagensbok.html'">dagensbok</button>
-        <script src="front-hand.JS"></script>
-    </body>
+        <div class="pages"></div>
+    </div>
+
+    <script>
+        let dates = document.getElementById("dates");
+
+        for (let i = 0; i < 6; i++) {
+            dates.innerHTML += "<span></span>";
+        }
+
+        for (let i = 1; i <= 30; i++) {
+            dates.innerHTML += "<span>" + i + "</span>";
+        }
+    </script>
+</body>
 </html>
