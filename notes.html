@@ -5,88 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Notes</title>
+    <link rel="stylesheet" href="css/notes.css">
 
-    <style>
-        body {
-            margin: 0;
-            font-family: Arial;
-            background: #a54b4b;
-        }
-
-        .book {
-            height: 100vh;
-            display: flex;
-        }
-
-        .page {
-            width: calc(100% - 90px);
-            background: #fffdf8;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-        }
-
-        .notes {
-            width: 70%;
-            height: 85%;
-            display: flex;
-            flex-direction: column;
-            text-align: center;
-        }
-
-        h1 {
-            font-size: 45px;
-            color: #333;
-            margin-bottom: 40px;
-        }
-
-        textarea {
-            flex: 1;
-            padding: 15px;
-            font: 20px Arial;
-            color: #333;
-            background: transparent;
-            border: none;
-            outline: none;
-            resize: none;
-        }
-
-        .buttons {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            gap: 40px;
-            padding: 20px;
-        }
-
-        .buttons button,
-        .buttons a {
-            background: none;
-            border: none;
-            color: #333;
-            font: 20px Arial;
-            text-decoration: none;
-            cursor: pointer;
-        }
-
-        .buttons button:hover,
-        .buttons a:hover {
-            text-decoration: underline;
-        }
-
-        .pages {
-            width: 90px;
-            background: repeating-linear-gradient(
-                to right,
-                white 0px 21px,
-                #ccc 22px,
-                white 24px
-            );
-            border-right: 12px solid #a54b4b;
-            box-sizing: border-box;
-            flex-shrink: 0;
-        }
-    </style>
 </head>
 <body>
     <div class="book">
@@ -116,5 +36,6 @@
             alert("Notes saved!");
         }
     </script>
+    <script src="front-hand.JS"></script>
 </body>
 </html>
