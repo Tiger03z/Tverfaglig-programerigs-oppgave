@@ -1,0 +1,66 @@
+/* Samme bok som på settings-siden */
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #a64b4b;
+}
+
+.book {
+    height: 100vh;
+    display: flex;
+}
+
+/* Den hvite siden */
+.page {
+    width: calc(100% - 90px);
+    background-color: #fffdf8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Arkene på høyre side */
+.pages {
+    width: 90px;
+    background: repeating-linear-gradient(
+        to right,
+        #ffffff 0px,
+        #ffffff 21px,
+        #cccccc 22px,
+        #ffffff 24px
+    );
+    border-right: 12px solid #a64b4b;
+}
+
+/* Innholdet midt på siden */
+.profil {
+    text-align: center;
+    color: #333;
+}
+
+h1 {
+    font-size: 65px;
+}
+
+input[type="text"] {
+    font-size: 18px;
+    padding: 10px;
+    border: 2px solid #a64b4b;
+    border-radius: 8px;
+    width: 250px;
+}
+
+button {
+    font-size: 18px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: #a64b4b;
+    color: white;
+    cursor: pointer;
+}
+
+a {
+    font-size: 16px;
+    color: #f17e7e;
+}

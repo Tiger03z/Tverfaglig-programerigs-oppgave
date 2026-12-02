@@ -7,10 +7,23 @@
     <link rel="stylesheet" href="css/profile.css">
 </head>
 <body class="setting">
-    <div>
-
+    <div class="book">
+        <div class="page">
+            <div class="profil">
+                <h1>MY PROFILE</h1>
+                <h2>Chose Your Name</h2>
+                <input id="name" type="text"> <button onclick="lagre()">Lagre</button>
+                <p><a href="settings.html">Back</a></p>
+            </div>
+        </div>
+        <div class="pages"></div>
     </div>
-    <a href='settings.html'>Back</a>
 <script src="front-end.JS"></script>
+<script>
+    function lagre() {
+        const navn = document.getElementById("name").value;
+        localStorage.setItem("navn", navn);
+    }
+</script>
 </body>
 </html>
