@@ -17,8 +17,7 @@
                 <textarea id="myNotes" placeholder="Write about your day..."></textarea>
 
                 <div class="buttons">
-                    <button onclick="saveNotes()">Save</button>
-                    <a href="dagensbok.html">Back to Page Today</a>
+                    <a onclick="saveNotes()" href="dagensbok.html">Back to Page Today</a>
                 </div>
             </div>
         </div>
@@ -33,9 +32,9 @@
 
         function saveNotes() {
             localStorage.setItem("notes-" + today, notes.value);
-            alert("Notes saved!");
+            
         }
     </script>
-    <script src="front-hand.JS"></script>
+    <script src="front-end.JS"></script>
 </body>
 </html>
