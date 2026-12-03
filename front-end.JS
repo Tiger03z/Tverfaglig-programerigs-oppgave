@@ -49,7 +49,7 @@ function brukFont(valg) {
 
     const tekster = document.querySelectorAll(".page, .page *");
     for (let i = 0; i < tekster.length; i++) {
-        if (tekster[i].tagName !== "BUTTON") {
+        if (tekster[i].tagName !== "BUTTON" && tekster[i].tagName !== "INPUT" && tekster[i].tagName !== "TEXTAREA") {
             tekster[i].style.color = farge;
         }
     }
