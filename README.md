@@ -10,14 +10,11 @@ for å installere prosjektet følg disse stegene:
 klon prosjektet fra GitHub:
 git clone https://github.com/brukernavn/prosjektnavn.git
 
-Gå inn i prosjektmappen:
-cd prosjektnavn
+Finn prosjektmappen
 
-installer:
-npm install
+Install Live server på VS Code
 
-start prosjektet:
-npm start
+Gå innpå index.html så trykk på Go Live nede i høyre hjørne for å starte programet
 
 3. Hvordan bruke prosjektet
 
