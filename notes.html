@@ -25,11 +25,15 @@
     </div>
 
     <script>
-        let today = new Date().toLocaleDateString("en-CA");
-        let notes = document.getElementById("myNotes");
 
+        // lagrer datoen notsene ble lagret
+        let today = new Date().toLocaleDateString("en-CA");
+        //for å hente id fra html til script
+        let notes = document.getElementById("myNotes");
+        //henter notsene ifølge datoen 
         notes.value = localStorage.getItem("notes-" + today) || "";
 
+        //når man tryker på lenken så saver den info men localStorege i chase/cookies på browser
         function saveNotes() {
             localStorage.setItem("notes-" + today, notes.value);
             

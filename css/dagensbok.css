@@ -28,11 +28,12 @@ body {
         .date {
             padding: 15px;
         }
-
+        
         .date input {
             font-size: 20px;
             border: none;
             background: transparent;
+            color: inherit;
         }
 
         .moods {

@@ -23,7 +23,9 @@
     </div>
     <button onclick="location.href='menu.html'"></button>
     <script src="front-end.JS"></script>
+   
     <script>
+        //gjør at man kan skifte navn på framsiden
         const navn = localStorage.getItem("navn");
         if (navn) {
             document.getElementById("Name").textContent = "By " + navn;

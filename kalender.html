@@ -21,7 +21,7 @@
 
                 <div class="month">
                     <span>❮</span>
-                    <h2>November 2026</h2>
+                    <h2>Desember 2026</h2>
                     <span>❯</span>
                 </div>
 
@@ -34,8 +34,8 @@
                 <div class="dates" id="dates"></div>
 
                 <div class="links">
-                    <a href="menu.html">Back to Menu</a>
                     <a href="dagensbok.html">Page Today</a>
+                    <a href="menu.html">Back to Menu</a>
                 </div>
 
             </div>
@@ -45,15 +45,17 @@
     </div>
 
     <script>
+        //henter id så de kan bruke det
         let dates = document.getElementById("dates");
-
-        for (let i = 0; i < 6; i++) {
-            dates.innerHTML += "<span></span>";
-        }
-
-        for (let i = 1; i <= 30; i++) {
+        //lager tomme melomrom i kalenderen
+        dates.innerHTML += "<span></span>";
+        
+        //lager talene i kalenderen
+        for (let i = 1; i <= 31; i++) {
             dates.innerHTML += "<span>" + i + "</span>";
         }
+        //dette må skiftes på vær månde manuenlt for at det skal være rikdig
+
     </script>
     <script src="front-end.JS"></script>
 </body>

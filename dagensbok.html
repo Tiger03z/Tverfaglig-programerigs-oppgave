@@ -54,15 +54,16 @@
     </div>
 
     <script>
+        //lager en global dato
         document.getElementById("todayDate").valueAsDate = new Date();
-
+        
+        //lage en hvit outline på enojies
         function selectMood(button) {
             let buttons = document.querySelectorAll(".moods button");
-
+            //for å fjerne hvite outine
             buttons.forEach(function(b) {
                 b.classList.remove("selected");
             });
-
             button.classList.add("selected");
         }
         
