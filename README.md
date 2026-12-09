@@ -16,16 +16,11 @@ Install Live server på VS Code
 
 Gå innpå index.html så trykk på Go Live nede i høyre hjørne for å starte programet
 
-3. Hvordan bruke prosjektet
-
-Bilder:
-
-
-4. Funksjunalitet
+3. Funksjunalitet
 Nettsiden er designet for å kunne fungere på:
 -PC
 -MAC
 -Telefon
 
-5. Forfatter og bidragsytere
+4. Forfatter og bidragsytere
 Oliver, Nikoline og William WL
